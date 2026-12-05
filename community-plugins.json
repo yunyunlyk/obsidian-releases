@@ -78685,5 +78685,12 @@
     "author": "daisen4",
     "description": "Highlight selected cards, directly connected cards, and connecting lines and arrows with adjustable strength. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "daisen4/obsidian-canvas-connected-card-focus"
+  },
+  {
+    "id": "club-hardware-manager",
+    "name": "Club Hardware Manager",
+    "author": "yunyunlyk",
+    "description": "Bilingual club hardware inventory, lending, returns and project tracking, stored as Markdown. 中英双语社团硬件管理。",
+    "repo": "yunyunlyk/club-hardware-manager"
   }
 ]
